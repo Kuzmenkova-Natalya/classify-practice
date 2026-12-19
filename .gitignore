@@ -1,0 +1,6 @@
+.venv/
+.env
+*.crt
+*.cer
+*.pem
+__pycache__/
